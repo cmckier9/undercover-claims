@@ -1,6 +1,6 @@
 # UnderCover Claims Platform
 
-An agentic claims platform for UnderCover Travel Insurance, a fictional travel insurer. Claims handlers work their queue in a React dashboard. The UnderCover Agent, built with LangGraph, decides claims, runs as a swarm, and improves its own configuration through evaluations. The platform deploys to AWS on Lambda and AgentCore Runtime.
+An agentic claims platform for UnderCover Travel Insurance, a fictional travel insurer, built as a guided project in Ed Donner's AI FDE course. Claims handlers work their queue in a React dashboard. The UnderCover Agent, built with LangGraph, decides claims, runs as a swarm, and improves its own configuration through evaluations. The platform deploys to AWS on Lambda and AgentCore Runtime.
 
 ## How I built it
 
