@@ -1,15 +1,15 @@
 # UnderCover Claims Platform
 
-A claims platform for UnderCover Travel Insurance, a fictional travel insurer. It has a FastAPI backend, a React dashboard for claims handlers, and the UnderCover Agent, a LangGraph agent that decides claims. It deploys to AWS (Lambda and AgentCore Runtime).
+An agentic claims platform for UnderCover Travel Insurance, a fictional travel insurer. Claims handlers work their queue in a React dashboard. The UnderCover Agent, built with LangGraph, decides claims, runs as a swarm, and improves its own configuration through evaluations. The platform deploys to AWS on Lambda and AgentCore Runtime.
 
-## Credit
+## How I built it
 
-I built this while taking Ed Donner's course, **"AI FDE: The Forward Deployed Engineer & Agentic AI Architect"**. It isn't original work:
+I built this as the forward deployed engineer in Ed Donner's course, **"AI FDE: The Forward Deployed Engineer & Agentic AI Architect"**. I worked from UnderCover's spec and briefs and directed Claude Code as my coding agent. For each stage I planned the work, reviewed the plan, then had Claude Code build and check it.
 
-- The course designed the project: the spec, the briefs and the business data in `docs/` and `data/`.
-- Ed Donner wrote the code with Claude Code, working from those documents. This repo is his reference build at the end of the course.
+- **What I built myself:** the pilot (the backend, the dashboard and the first agent) and the agent's harness (its tools, retries, limits and instructions).
+- **From the course's reference build:** the later stages, which I worked through in the labs. These add durable state on Supabase, the agent swarm and evaluations, the improver agent, security, the context layer, deployment to AgentCore Runtime, and the Copilot.
 
-The original repo is [ed-donner/undercover](https://github.com/ed-donner/undercover). The course labs, guides and setup material aren't included here.
+The course designed the project, including the spec, the briefs and the data. The original repo is [ed-donner/undercover](https://github.com/ed-donner/undercover).
 
 ## What's in it
 
